@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: C:\Users\MUHARDIANAB\Documents\GitHub\SimpleIO-ATmega2561\Simple_ModuleIO\Simple_ModuleIO.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=simple_moduleio-roundholes.txt|DrillLayers=gtl,g1,g2,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=simple_moduleio-slotholes.txt|DrillLayers=gtl,g1,g2,gbl
